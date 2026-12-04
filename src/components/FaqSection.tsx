@@ -57,7 +57,7 @@ function FaqAccordionItem({
         <ChevronDown
           className={cn(
             "mt-0.5 h-5 w-5 shrink-0 text-slate-400 transition-transform duration-200",
-            !open && "rotate-180",
+            open && "rotate-180",
           )}
           aria-hidden
         />
